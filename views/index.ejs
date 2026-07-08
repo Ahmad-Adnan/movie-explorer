@@ -1,0 +1,104 @@
+<%- include("partials/header") %>
+
+    <div class="hero">
+
+        <div class="overlay">
+
+            <div class="container">
+
+                <h1>🎬 Movie Explorer</h1>
+
+                <p>
+                    Search your favourite movies instantly.
+                </p>
+
+                <form id="searchForm" action="/search" method="GET">
+
+                    <input type="text" name="movie" placeholder="Enter Movie Name..." required>
+
+                    <button type="submit">
+                        Search
+                    </button>
+
+                </form>
+                <div class="button-group">
+                
+                    <button id="randomMovie" type="button" class="btn random-btn">
+                        🎲 Surprise Me
+                    </button>
+                
+                </div>
+
+                <!-- Loading Spinner -->
+                <div id="loader" class="loader hidden">
+
+                    <div class="spinner"></div>
+
+                    <p>Searching movie...</p>
+
+                </div>
+
+                <!-- Recent Search History -->
+                <div class="history">
+
+                    <h3>Recent Searches</h3>
+
+                    <div id="history"></div>
+
+                </div>
+                <div class="favorites">
+
+                    <h3>❤️ Favorite Movies</h3>
+
+                    <div id="favorites"></div>
+
+                </div>
+                <div class="popular">
+                
+                    <h2>🔥 Popular Movies</h2>
+                
+                    <div class="movie-grid">
+                
+                        <a href="/search?movie=Inception" class="movie-item">
+                            🎬 Inception
+                        </a>
+                
+                        <a href="/search?movie=Interstellar" class="movie-item">
+                            🚀 Interstellar
+                        </a>
+                
+                        <a href="/search?movie=Avatar" class="movie-item">
+                            🌍 Avatar
+                        </a>
+                
+                        <a href="/search?movie=The Dark Knight" class="movie-item">
+                            🦇 The Dark Knight
+                        </a>
+                
+                        <a href="/search?movie=Titanic" class="movie-item">
+                            🚢 Titanic
+                        </a>
+                
+                        <a href="/search?movie=Joker" class="movie-item">
+                            🤡 Joker
+                        </a>
+                
+                        <a href="/search?movie=Oppenheimer" class="movie-item">
+                            💥 Oppenheimer
+                        </a>
+                
+                        <a href="/search?movie=Dune" class="movie-item">
+                            🏜️ Dune
+                        </a>
+                
+                    </div>
+                
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <%- include("partials/footer") %>
